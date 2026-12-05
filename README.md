@@ -39,7 +39,7 @@
 > **Our goal is building deterministic security tooling for paying engineering teams -- not performing complimentary bug-hunting, triage, or maintenance for multi-billion-dollar hardware, cloud, and platform vendors.**
 >
 > - Want to verify detection precision with concrete source code, line numbers, and `git apply --check`-verified patches first? Inspect our open **9.48M LOC Proof-of-Precision Audit**: [`coboliqcom/linux-kernel-9m-loc-codetruth-audit`](https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit).
-> - Want the full unredacted 9-file `--critical-found` triage pack generated on **your own** C/C++ repository (100% air-gapped, on-prem or private VPC)? Deploy the container directly from [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) or contact us on [LinkedIn](https://www.linkedin.com/in/adrian-skwarek-72295932b/).
+> - Want the full unredacted 9-file `--critical-found` triage pack generated on **your own** C/C++ repository (100% air-gapped, on-prem or private VPC)? Deploy the container directly from [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) or contact us on [LinkedIn](https://www.linkedin.com/in/coboliq/).
 
 ---
 
@@ -141,4 +141,4 @@ writes all **9 deterministic artifacts** in under one second after scan completi
 
 ---
 
-**Enterprise Deployment & EU CRA Compliance:** [AWS Marketplace -- Decode.IQ](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) | [Precision Proof Repo (9.48M LOC + Patches)](https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit) | [coboliq.com](https://coboliq.com) | [LinkedIn](https://www.linkedin.com/in/adrian-skwarek-72295932b/)
+**Enterprise Deployment & EU CRA Compliance:** [AWS Marketplace -- Decode.IQ](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) | [Precision Proof Repo (9.48M LOC + Patches)](https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit) | [coboliq.com](https://coboliq.com) | [LinkedIn](https://www.linkedin.com/in/coboliq/)
