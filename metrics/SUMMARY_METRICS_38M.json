@@ -1,0 +1,88 @@
+{
+  "benchmark_name": "Full Linux Kernel Mainline (100% Tree, 38.18M LOC) -- Deterministic CodeTruth Benchmark",
+  "courtesy": "C Hardening & Bug Hunting -- Courtesy of Cobol.IQ / Decode.IQ IT Team",
+  "engine": "DecodeIQ Deterministic CodeTruth Engine v0.9.1",
+  "mode": "audit-only + critical-found (3-pass layered funnel, 100% air-gapped, zero-LLM)",
+  "redaction_policy": "File paths, line numbers, symbols, snippets, and patches are intentionally redacted from public release. Full 9-file triage packs are delivered exclusively in licensed Decode.IQ deployments.",
+  "target": {
+    "repository": "https://github.com/torvalds/linux",
+    "commit": "5dff0c81e94cd72d52bdfbb6044462c1be10f8d0",
+    "coverage": "100% of .c and .h source files"
+  },
+  "telemetry": {
+    "files_scanned": 64924,
+    "total_lines": 38175157,
+    "scan_time_ms": 181011,
+    "wall_clock_sec": 181.83,
+    "triage_export_sec": 0.82,
+    "throughput_loc_per_sec": 210900,
+    "exit_code": 0,
+    "crashes": 0,
+    "llm_tokens_used": 0,
+    "cwe_506_backdoor_false_positives": 0
+  },
+  "funnel": {
+    "layer0_raw_total": 398380,
+    "raw_critical": 3810,
+    "raw_high": 49915,
+    "raw_medium": 344655,
+    "raw_low": 0,
+    "pass1_excluded_tests_tools": 7325,
+    "layer1_production_crit_high": 46400,
+    "layer1_production_critical": 3041,
+    "layer1_production_high": 43359,
+    "layer2_high_signal_pool": 429,
+    "layer2_candidates_only": 354,
+    "layer3_pure_bugs": 75,
+    "cumulative_noise_reduction_pct": 99.981
+  },
+  "layer1_domain_buckets": {
+    "memory_and_allocation": 860,
+    "buffers_and_format_strings": 777,
+    "integer_and_truncation": 43681,
+    "crypto_and_backdoors": 1082,
+    "excluded_tests_and_tools": 7325
+  },
+  "layer3_by_cwe": {
+    "CWE-120": 29,
+    "CWE-134": 23,
+    "CWE-467": 10,
+    "CWE-193": 6,
+    "CWE-457": 5,
+    "CWE-415": 1,
+    "CWE-562": 1,
+    "CWE-506": 0
+  },
+  "layer3_by_top_level_dir": {
+    "drivers": 42,
+    "arch": 16,
+    "security": 9,
+    "fs": 3,
+    "sound": 2,
+    "net": 2,
+    "include": 1
+  },
+  "layer2_candidates_by_cwe": {
+    "CWE-14": 105,
+    "CWE-197": 89,
+    "CWE-134": 74,
+    "CWE-208": 51,
+    "CWE-476": 26,
+    "CWE-680": 9
+  },
+  "layer2_candidates_by_top_level_dir": {
+    "drivers": 215,
+    "fs": 42,
+    "net": 33,
+    "lib": 14,
+    "arch": 12,
+    "security": 11,
+    "crypto": 8,
+    "sound": 8,
+    "include": 4,
+    "kernel": 3,
+    "virt": 2,
+    "block": 1,
+    "io_uring": 1
+  }
+}
